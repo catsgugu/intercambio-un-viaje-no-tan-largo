@@ -135,6 +135,7 @@ header h2 {
 }
 
 header h3 {
+    margin-top: 0;
     font-size: calc(1.1rem + 1.15vw);
 }
 
@@ -356,3 +357,4 @@ dd em {
         transition: none;
     }
 }
+
